@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #f9fafb;
+    --text: #111827;
+    --muted: #6b7280;
+    --primary-600: #4f46e5;
+    --rose-600: #f43f5e;
+    --amber-600: #f59e0b;
+    --purple-600: #7c3aed;
+  }
+  .dark {
+    --bg: #0f172a;
+    --text: #f8fafc;
+    --muted: #9ca3af;
+    --primary-600: #4f46e5;
+    --rose-600: #f43f5e;
+    --amber-600: #f59e0b;
+    --purple-600: #7c3aed;
+  }
+  body { background-color: var(--bg); color: var(--text); transition: background-color .2s, color .2s; }
+}
